@@ -1,0 +1,200 @@
+{
+  "about": "Short release notes for the Android app's update popup, newest first. A few bullets per version; the full notes are in VERSIONS.md. Add the new version here with each release.",
+  "versions": [
+    {
+      "code": 38,
+      "name": "1.37",
+      "title": "Dictionary Home-Screen Widget, Quick vs Deep AI Search & Saved AI History",
+      "notes": [
+        "⚡ Quick AI vs ✨ Deep AI in Dictionary: choose ⚡ Quick AI (MINIMAL thinking, top 1-2 everyday Taiwan expressions with local 注音 for fast replies) or ✨ Deep AI (full breakdown, examples & cultural notes), plus a 1-tap ✨ Go Deep upgrade on any Quick result",
+        "Auto-Saved AI Searches sorted by recency: every AI search & follow-up is saved automatically (newest first) under the new ✨ AI Saved tab and a 1-tap Recent AI strip on Dictionary",
+        "New Android Home-Screen Dictionary Widget (辭典 Taiwan Dictionary): resizable search bar (auto-focuses keyboard), 💬 LINE Decoder & ✨ AI Saved shortcuts, plus up to 3 clickable recent AI searches that stay live-synced"
+      ]
+    },
+    {
+      "code": 37,
+      "name": "1.36",
+      "title": "Background Podcast Queue, Music/Spotify Export, Optional Ambience, Smart Voice Coach VAD & Homophone Fix",
+      "notes": [
+        "Background Podcast Queue & Foreground Service: generate 1 chapter at a time (🎙 Ch. N only) or all remaining chapters; keeps running safely when switching screens, switching apps, or locking the phone, with live progress banner, notification & automatic retry on network blips",
+        "Export Podcasts to Music Library & Spotify (.m4a): stitches chapters into AAC-LC .m4a under Music/HuayuPractice/<Series>/ with Album/Artist/Track tags & generated series cover art, plus Share .m4a, Open Spotify, and optional Auto-save to Music",
+        "Optional offline Podcast Ambience (Clean by default): toggle 🎧 Studio, ☕ Cafe, 🌧 Rain, or 🏮 Street with adjustable volume, smooth voice-ducking & chapter chimes on export — remix any existing episode anytime for $0",
+        "Smarter & Faster Voice Coach (Roleplay): adaptive Voice Activity Detection auto-pauses cleanly on silence (never sends silent audio) and auto-sends ~1.8s after you finish speaking, plus MINIMAL thinking mode & leaner uploads for much snappier 1-on-1 Free-Talk replies",
+        "Fixed Listening Quiz homophones: words with identical pronunciation (like 哎 vs 唉) no longer appear together as competing choices"
+      ]
+    },
+    {
+      "code": 36,
+      "name": "1.35",
+      "title": "AI Token Cost & Budgets, Scoped AI Voice & Opt-In Reading Voice",
+      "notes": [
+        "New 📊 Token Cost & Budget dashboard in ⚙ AI Setup: tracks real API input/output tokens & estimated USD cost per model (Today & 7-day), with configurable Daily & Weekly USD budgets and optional hard-cap protection",
+        "AI Taiwan Voice no longer spends quota on flashcards, quizzes, dictionary, or single tapped words — scoped to Roleplay replies, Podcast Studio Audio, and a new opt-in ✨ AI toggle inside Reading passages (OFF by default)",
+        "Auto-purges legacy v1 cached TTS clips so pre-v1.34 voiceover instructions never replay"
+      ]
+    },
+    {
+      "code": 35,
+      "name": "1.34",
+      "title": "2-Host AI Taiwan Mandarin Podcast Series (6+ Min Episodes)",
+      "notes": [
+        "New 🎙 Podcast Series tab inside Reading (閱讀): serialized 6+ minute, 6-chapter episodes with 2 recurring Taiwanese hosts across 6 Taiwan series or custom shows, remembering previous episodes & teasers",
+        "Choose 全中文 Taiwan Mandarin (TOCFL-matched) or 雙語 Bilingual (ZH+EN), plus optional Weave in my cards to embed up to 6 due / My cards words naturally into the episode",
+        "Native 2-speaker Gemini 3.8 TTS studio WAV player (cached offline for instant $0 replays) with scrub bar, -10s/+10s, chapter auto-advance, 0.75×/1.0×/1.15× speed, free Device TTS fallback, shadowing, Character Anatomy & + Card vocab"
+      ]
+    },
+    {
+      "code": 34,
+      "name": "1.33",
+      "title": "Real-Audio Roleplay Upload, Faster Gemini Replies & LINE Decoder Fix",
+      "notes": [
+        "Roleplay 🎧 AI Audio mode: records your real voice and uploads directly to Gemini multimodal (no premature STT cutoffs; coaches actual spoken tones & Taiwan phrasing), with 1-tap toggle to 🎙 Device STT",
+        "Faster Gemini replies: uses LOW thinking level on 3.8/3.6 Flash & 4 Hydrogen, trims redundant Roleplay output tokens, adds a Cancel button, and removes retired gemini-2.5-flash-lite from fallbacks",
+        "Fixed 💬 Decode on Android phones so the LINE / Message Decoder opens immediately in full view, plus a 1-tap 📋 Paste & Decode button"
+      ]
+    },
+    {
+      "code": 33,
+      "name": "1.32",
+      "title": "Live Voice Coach, AI Taiwan Voice, Audio Tone Check, LINE Decoder & Custom Readings",
+      "notes": [
+        "Live Voice Dialogue Simulator in Roleplay: new Free-Talk Taiwan Coach (自由對話) + 📞 Live Voice Loop (coach speaks aloud, mic auto-opens, auto-sends) using free device TTS or optional AI Taiwan Voice",
+        "Optional AI Taiwan Voice (gemini-3.8-flash-lite-tts / OpenAI TTS) with local audio cache and optional separate Voice API key so you can keep a free key for text AI",
+        "Gemini 3.8 Flash prioritized first with automatic fallback to 3.5-flash-lite & 2.5-flash-lite",
+        "Dictionary AI upgrades: one-tap follow-up refinement chips, 💬 LINE / Chinese Message Decoder with 3 ready-to-copy replies, ✨ AI Nuance & Compare on any entry, and 📋 Clipboard Copy everywhere",
+        "🎧 AI Audio Tone Coach in Speaking (grades real voice pitch/tones via Gemini multimodal) and ✨ AI Custom Taiwan Reading & 2-Speaker Dialogue Generator in Reading"
+      ]
+    },
+    {
+      "code": 32,
+      "name": "1.31",
+      "title": "Tablet & PC mode (Xiaomi Pad 7 Pro & desktop)",
+      "notes": [
+        "Persistent left Navigation Rail on landscape tablets (≥960dp) & PC browsers (expanding to a labeled sidebar at ≥1440px), plus a 2-column Home dashboard",
+        "Full keyboard shortcuts across Flashcards, Quizzes, Tone Quiz, Dictionary, Reading, and Speaking",
+        "Two-pane Dictionary inspector with live Character Anatomy & AI lookup side-by-side",
+        "Two-pane Reading Companion & Roleplay Taiwan Coach drawer with inline word lookup and session phrases",
+        "Side-by-side Tone Quiz + live 4×4 Tone-Pair Map, Speaking + Spoken Accuracy/Anatomy, Hands-Free + clickable Up-Next queue, plus two-pane Grammar, History, and Topics"
+      ]
+    },
+    {
+      "code": 31,
+      "name": "1.30",
+      "title": "Speaking, Hands-Free Commute, Taiwan Roleplay, Character Anatomy & 4×4 Tone Map",
+      "notes": [
+        "Speaking drills & Reading shadowing (🎙) with zh-TW speech recognition and character-level visual match feedback",
+        "Hands-Free Commute mode: auto-cycles English prompts, speak pause, and slow/normal Taiwan Mandarin audio",
+        "Taiwan Roleplay (8 everyday Taiwan scenarios + custom) with voice/text replies, naturalness coaching, and automatic Gemini 503 retry/fallback",
+        "Visual Character Anatomy (字形): tap any character to see its radical, phonetic hint, sound family, and visual lookalikes",
+        "4×4 Tone-Pair Heat Map in Tone Quiz: see your accuracy on every tone pair and tap any cell to drill 10 words"
+      ]
+    },
+    {
+      "code": 30,
+      "name": "1.29",
+      "title": "Instant live dictionary search",
+      "notes": [
+        "Dictionary search over the 124,000+ Taiwan pack is now ~100x faster (precomputed search index + instant cancellation while typing)"
+      ]
+    },
+    {
+      "code": 29,
+      "name": "1.28",
+      "title": "Updated Gemini model & sentence-aware AI lookup",
+      "notes": [
+        "Updated default Gemini model to gemini-3.5-flash-lite (automatically migrates saved gemini-2.5-flash settings)",
+        "AI lookup now handles full English sentences directly with ready-to-say Taiwan Mandarin options across registers"
+      ]
+    },
+    {
+      "code": 28,
+      "name": "1.27",
+      "title": "Taiwan dictionary, everyday vernacular & live AI lookup",
+      "notes": [
+        "All words is now a full Dictionary with ranked English-phrase search and + Add to My cards",
+        "Built-in guide of 334 contemporary Taiwan conversational phrases with spoken examples and Taiwan usage notes",
+        "Optional offline download of a 124,000+ entry Taiwan dictionary (~4.4 MB) with MOE Taiwan readings and Taiwan vs Mainland redirects",
+        "Optional bring-your-own-key live AI lookup (Gemini or OpenAI) for everyday Taiwan phrasing explanations"
+      ]
+    },
+    {
+      "code": 27,
+      "name": "1.26",
+      "title": "Practice sheets, Undo, and flashcards for tablets",
+      "notes": [
+        "Print practice sheets with squares to write in (⋮ → Practice sheet), or save them as PDF",
+        "Flashcards: Undo brings back the card you just rated",
+        "Tablets and landscape: characters on the left, meaning and examples on the right"
+      ]
+    },
+    {
+      "code": 26,
+      "name": "1.25",
+      "title": "Choose your tone colours",
+      "notes": ["Setting up the full app starts by choosing tone colours, with red · green · blue · purple recommended"]
+    },
+    {
+      "code": 25,
+      "name": "1.24",
+      "title": "New icon",
+      "notes": ["The app icon shows 華, the first character of 華語練習"]
+    },
+    {
+      "code": 24,
+      "name": "1.23",
+      "title": "A fairer first choice",
+      "notes": ["First launch: beginner mode and the full app are two equal choices, each listing what it includes"]
+    },
+    {
+      "code": 23,
+      "name": "1.22",
+      "title": "Measure words and a better grammar quiz",
+      "notes": [
+        "Grammar: a new 量詞 Measure words section, with tables and its own quiz",
+        "Grammar quiz: wrong options are now words of the same kind, so you have to think",
+        "Beginner mode: a banner with a button to switch to the full app",
+        "This popup: release notes for every version you've missed"
+      ]
+    },
+    {
+      "code": 22,
+      "name": "1.21",
+      "title": "New Culture tile",
+      "notes": ["The Culture tile shows 臺 (Taiwan), since Culture now holds slang, Taiwanese and history too"]
+    },
+    {
+      "code": 21,
+      "name": "1.20",
+      "title": "Steadier reading filters",
+      "notes": ["Reading: the filters are three equal buttons that stay in place"]
+    },
+    {
+      "code": 20,
+      "name": "1.19",
+      "title": "Engineering levels and Dark grey",
+      "notes": [
+        "Reading: engineering passages have their own level menu",
+        "Options → Appearance: a new Dark grey theme"
+      ]
+    },
+    {
+      "code": 19,
+      "name": "1.18",
+      "title": "Colloquial phrasebook for beginners",
+      "notes": [
+        "Beginner mode: a Colloquial tile with 25 everyday Taiwan phrases",
+        "Numbers and money moved into the Phrasebook"
+      ]
+    },
+    {
+      "code": 18,
+      "name": "1.17",
+      "title": "Reading",
+      "notes": [
+        "New: Reading, 110 short passages at every level, with questions afterwards",
+        "Culture has tabs: food and culture, 口語 Colloquial, 台語 Taiwanese and History",
+        "174 colloquial words and a Taiwanese pronunciation guide"
+      ]
+    }
+  ]
+}

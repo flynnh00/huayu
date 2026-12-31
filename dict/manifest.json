@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "built": "2026-12-25",
+  "file": "dict/tw-dict.tsv.gz",
+  "entries": 124380,
+  "vernacular": 334,
+  "size": 4574510,
+  "uncompressedSize": 12060175,
+  "sha256": "83a53d52a8d4e9a93dc863173d8669d81ed06b279a133011b91a4e3babab2286",
+  "credits": "CC-CEDICT (CC BY-SA 4.0), Taiwan MOE Revised Mandarin Dictionary (CC BY-ND 3.0 TW), OpenCC Taiwan phrases (Apache 2.0), HuayuPractice Taiwan vernacular guide"
+}
